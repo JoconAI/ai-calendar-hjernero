@@ -193,6 +193,266 @@ const days = [
   }
 ];
 
+const englishDays = [
+  {
+    title: "Notice the thought",
+    category: "Creating a little distance",
+    tip: "A thought can feel like a message, but it isn't always a fact. Simply noticing the thought can create a little breathing room.",
+    exercise: "When a thought shows up, try saying: “I notice that I'm thinking …” Finish the sentence without having to solve anything.",
+    picture: "Watch a cloud for half a minute. Give it a name, then let it drift by."
+  },
+  {
+    title: "Your little circle of control",
+    category: "From worry to a next step",
+    tip: "Some things are within your influence; others aren't yours to control alone. Telling the difference can make the next step clearer.",
+    exercise: "Think of one thing that's on your mind. Ask: “What's one small thing I can actually do about this today?” Write it down, or let the rest wait.",
+    picture: "Draw a small circle around what you can influence, and leave the rest outside it."
+  },
+  {
+    title: "A calm breath",
+    category: "A pause for your body",
+    tip: "You don't need to change your breathing. Just notice it as it is right now.",
+    exercise: "Put both feet on the floor. Notice three easy exhales without forcing or counting. Stop if it feels uncomfortable.",
+    music: "Weightless — Marconi Union"
+  },
+  {
+    title: "The worry mailbox",
+    category: "Park the racing thoughts",
+    tip: "Going over a worry again and again doesn't necessarily make it go away. Sometimes you can make an appointment with it instead.",
+    exercise: "Write the worry on a note and put it in a drawer. If you like, choose a specific time to look at it later.",
+    picture: "Imagine a little mailbox. You can put the thought there and pick it up later — or leave it there."
+  },
+  {
+    title: "From problem to possibility",
+    category: "A kinder next step",
+    tip: "When we focus on what's not working, it can be hard to spot what might help. One small solution-focused question can open a door.",
+    exercise: "Swap “Everything is going wrong” for “What would make the next ten minutes a little easier?” Find one answer.",
+    picture: "Draw a tiny seed beside a challenge. What's the first thing that could help it grow?"
+  },
+  {
+    title: "Sensory safari",
+    category: "Back to right here",
+    tip: "Your attention can take a break from thoughts by landing on something concrete around you.",
+    exercise: "Find 3 things you can see, 2 sounds you can hear, and 1 place where your body is resting against something.",
+    music: "Gymnopédie No. 1 — Erik Satie"
+  },
+  {
+    title: "Give your shoulders a break",
+    category: "A pause for your body",
+    tip: "Your body can be part of the pause. Movement doesn't have to be a workout to count.",
+    exercise: "Gently lift your shoulders towards your ears, then let them drop. Slowly roll them once forwards and once backwards.",
+    picture: "Imagine taking a warm scarf off your shoulders for a moment."
+  },
+  {
+    title: "One thing at a time",
+    category: "Less mental noise",
+    tip: "When many things call for your attention at once, your brain can end up holding them all open. Choose one small piece to start with.",
+    exercise: "Write down three things on your mind. Star the smallest next action — not the most important thing in your whole life.",
+    picture: "Draw one little puzzle piece. It doesn't have to be the whole picture."
+  },
+  {
+    title: "A one-minute window break",
+    category: "Rest your eyes",
+    tip: "Gently looking at something around you can be a small break from screens and focus.",
+    exercise: "Look out a window or at something farther away. Find three colours and let your eyes rest without searching for anything in particular.",
+    music: "Nuvole Bianche — Ludovico Einaudi"
+  },
+  {
+    title: "What would you say to a friend?",
+    category: "Speak kindly to yourself",
+    tip: "We can often be more patient with other people than with ourselves. Try offering some of your own kindness back to yourself.",
+    exercise: "Think of something you blame yourself for. Write one sentence to yourself as you would to a good friend in the same situation.",
+    picture: "Draw a little heart on a note and put it somewhere you'll see tomorrow."
+  },
+  {
+    title: "Listen to the room",
+    category: "Back to right here",
+    tip: "You don't have to find silence. Just let the sounds be there without turning them into a task.",
+    exercise: "Close your eyes if that feels comfortable, and listen for one nearby sound and one farther away. Keep your eyes open if that suits you better.",
+    music: "Clair de Lune — Claude Debussy"
+  },
+  {
+    title: "The kind boundary",
+    category: "Less mental noise",
+    tip: "Saying no or “not right now” can make room for the things that already matter.",
+    exercise: "Find one small thing you can postpone, simplify, or ask for help with. Practise saying: “I'll come back to this tomorrow.”",
+    picture: "Draw a door left ajar. What would you like to invite in — and what can wait outside?"
+  },
+  {
+    title: "Shake off the day",
+    category: "A pause for your body",
+    tip: "A little movement can mark the shift between tasks, or between work and free time.",
+    exercise: "Stand up if you'd like. Gently shake your hands for ten seconds, then notice your feet on the floor.",
+    picture: "Imagine the day's little bits of dust falling away like snow."
+  },
+  {
+    title: "Thoughts on paper",
+    category: "Park the racing thoughts",
+    tip: "Getting thoughts out of your head and onto paper can make them easier to look at — without having to find a solution right away.",
+    exercise: "Set a timer for two minutes and write down everything on your mind. Stop when time is up. It's up to you whether to keep the paper.",
+    music: "River Flows in You — Yiruma"
+  },
+  {
+    title: "Find your next small action",
+    category: "From worry to a next step",
+    tip: "You don't need to see the whole way ahead. One small, realistic step is a direction too.",
+    exercise: "Choose something you've been putting off. Do only the first action: find the document, write the heading, or send one question.",
+    picture: "Draw one footprint. That's today's distance."
+  },
+  {
+    title: "Give your pause a name",
+    category: "A pause for your body",
+    tip: "A small transition ritual can remind you that you don't have to move straight from one thing to the next.",
+    exercise: "Make a cup of tea, stretch your legs, or gaze into the distance. Quietly say: “I'm taking a short break now.”",
+    music: "Have Yourself a Merry Little Christmas — Judy Garland"
+  },
+  {
+    title: "Worry or a plan?",
+    category: "From worry to a next step",
+    tip: "A worry often asks “what if?”. A plan points to something concrete you can do. You can switch tracks.",
+    exercise: "Write your worry as a question. Then add: “If that happens, I can …” Note one possible answer and set the rest aside.",
+    picture: "Draw a little path from “what if?” to “if it happens, then …”."
+  },
+  {
+    title: "Notice what's already helping",
+    category: "A kinder perspective",
+    tip: "The hard things can take up a lot of space without being the only things that exist. Noticing a small source of support doesn't mean denying problems.",
+    exercise: "Name one thing that makes today a little easier: a person, a habit, a place, or something you've already managed.",
+    music: "Holocene — Bon Iver"
+  },
+  {
+    title: "Slow one thing down",
+    category: "Calm through the senses",
+    tip: "A familiar moment can become a pause when you give it a little more attention.",
+    exercise: "Eat or drink something in three slow bites or sips. Notice the temperature, flavour, and texture.",
+    picture: "Find something with an interesting surface. Look at its pattern as if you've never seen it before."
+  },
+  {
+    title: "A little energy check-in",
+    category: "Listen to yourself",
+    tip: "Energy comes and goes. You don't have to force yourself to feel differently in order to care for how you're doing.",
+    exercise: "Ask yourself: “What would feel caring right now — more quiet, a little movement, water, or connection?” Choose what's possible.",
+    music: "Spiegel im Spiegel — Arvo Pärt"
+  },
+  {
+    title: "Ask with curiosity",
+    category: "A kinder perspective",
+    tip: "A question can open up more possibilities than a harsh judgement of yourself or someone else.",
+    exercise: "Change “Why can I never …?” to “What's making this hard right now, and what might help a little?”",
+    picture: "Draw a question mark as a winding little path — not as a mistake."
+  },
+  {
+    title: "Close one mental tab",
+    category: "Less mental noise",
+    tip: "Not everything has to be finished today. Deciding what can wait is a decision too.",
+    exercise: "Choose one open task. Write down its next step and when you'll return to it. Then close the tab — literally or in your mind.",
+    music: "The Heart Asks Pleasure First — Michael Nyman"
+  },
+  {
+    title: "Pass on a little kindness",
+    category: "Calm together",
+    tip: "Moods affect one another. A small kind gesture can make a conversation or a room feel better for more people.",
+    exercise: "Send a short message with thanks, appreciation, or an honest “How are you?”. You don't have to solve anything for the other person.",
+    picture: "Draw a little star for someone who made your day a bit easier."
+  },
+  {
+    title: "Your own calm recipe",
+    category: "Take it with you",
+    tip: "You've now tried several small ways to pause. Keep only what worked for you — the rest can stay here.",
+    exercise: "Choose one exercise from the calendar to take with you. Write it on a note or say it out loud. It's your recipe, not a rule.",
+    music: "Merry Christmas, Mr. Lawrence — Ryuichi Sakamoto"
+  }
+];
+
+const interfaceText = {
+  da: {
+    pageTitle: "HjerneRO · 24 små pauser",
+    metaDescription: "24 små, venlige pauser til mere HjerneRO i december.",
+    wordmarkAria: "HjerneRO julekalender, forsiden",
+    navActionsAria: "Sprog og navigation",
+    navAbout: "Om kalenderen",
+    languageButton: "English",
+    languageButtonAria: "Skift sprog til engelsk",
+    heroEyebrow: "En venlig decemberpause",
+    heroLineOne: "Lidt mere",
+    heroHighlight: "ro",
+    heroLineTwo: "mellem tankerne.",
+    heroIntro: "24 små låger med HjerneRO-inspirerede idéer. Vælg én, der passer til dig i dag — det tager kun et øjeblik.",
+    welcomeNote: "Ingen præstation, ingen perfekt jul. Bare et lille pusterum, når du har lyst.",
+    artCaption: "find dit lille åndehul",
+    calendarEyebrow: "Din lille pausekalender",
+    calendarHeading: "Åbn en låge",
+    progressAria: "Pauser prøvet",
+    calendarHint: "Alle låger er åbne — vælg frit, spring rundt, og kom tilbage når som helst.",
+    calendarGridAria: "Julekalenderens 24 låger",
+    closingHeading: "Små skridt tæller også",
+    closingBody: "Mindcamp beskriver HjerneRO som redskaber til færre bekymringer, mindre tankemylder og mere fokus på det, du kan påvirke. Kalenderens øvelser er selvstændige, generelle forslag — ikke gengivelse af kursusmateriale eller behandling. Hvis noget ikke føles rart, så stop eller vælg en anden pause.",
+    backToDoors: "Til lågerne ↑",
+    sourcesHeading: "Læs mere",
+    sourceMindcamp: "Mindcamp · offentligt om HjerneRO",
+    sourceCourse: "HjerneRO-forløbet · Mindcamp (login kan kræves)",
+    sourceNhs: "NHS · breathing exercises for stress",
+    sourceWho: "WHO · Doing What Matters in Times of Stress",
+    footerUnofficial: "En uofficiel, HjerneRO-inspireret kalender",
+    footerDisclaimer: "Generel inspiration — ikke behandling eller rådgivning · Fremdrift gemmes lokalt",
+    closeDoorAria: "Luk lågen",
+    practiceLabel: "Din lille øvelse",
+    musicLabel: "Hvis du har lyst til et lydspor",
+    progressLabel: (count) => `${count} af 24 pauser prøvet`,
+    doorLabel: (number, title, complete, today) => `Låge ${number}: ${title}${complete ? ", prøvet" : ""}${today ? ", i dag" : ""}`,
+    todayLabel: "I DAG",
+    dialogDay: (number) => `Låge ${number} · 1.–24. december`,
+    completeButton: "Markér som prøvet",
+    completedButton: "✓  Den her pause har jeg prøvet",
+    storageWarning: "Din browser tillader ikke lokal lagring, så fremdriften gemmes ikke efter besøget."
+  },
+  en: {
+    pageTitle: "HjerneRO · 24 small pauses",
+    metaDescription: "24 gentle pauses for a little more calm in December.",
+    wordmarkAria: "HjerneRO Christmas calendar, home",
+    navActionsAria: "Language and navigation",
+    navAbout: "About this calendar",
+    languageButton: "Dansk",
+    languageButtonAria: "Switch language to Danish",
+    heroEyebrow: "A kind December pause",
+    heroLineOne: "A little more",
+    heroHighlight: "calm",
+    heroLineTwo: "between your thoughts.",
+    heroIntro: "24 little doors with HjerneRO-inspired ideas. Choose one that feels right today — it only takes a moment.",
+    welcomeNote: "No pressure, no perfect Christmas. Just a little breathing space whenever you feel like it.",
+    artCaption: "find your little breathing space",
+    calendarEyebrow: "Your little pause calendar",
+    calendarHeading: "Open a door",
+    progressAria: "Pauses tried",
+    calendarHint: "All doors are open — choose freely, jump around, and come back whenever you like.",
+    calendarGridAria: "The 24 doors of the calendar",
+    closingHeading: "Small steps count, too",
+    closingBody: "Mindcamp describes HjerneRO as tools for fewer worries, less overthinking, and more focus on what you can influence. The calendar's exercises are independent, general suggestions — not course material or treatment. If something doesn't feel right, stop or choose another pause.",
+    backToDoors: "Back to the doors ↑",
+    sourcesHeading: "Learn more",
+    sourceMindcamp: "Mindcamp · public information about HjerneRO",
+    sourceCourse: "The HjerneRO course · Mindcamp (login may be required)",
+    sourceNhs: "NHS · breathing exercises for stress",
+    sourceWho: "WHO · Doing What Matters in Times of Stress",
+    footerUnofficial: "An unofficial, HjerneRO-inspired calendar",
+    footerDisclaimer: "General inspiration — not treatment or advice · Progress is saved on this device",
+    closeDoorAria: "Close door",
+    practiceLabel: "A small exercise",
+    musicLabel: "If you'd like a soundtrack",
+    progressLabel: (count) => `${count} of 24 pauses tried`,
+    doorLabel: (number, title, complete, today) => `Door ${number}: ${title}${complete ? ", tried" : ""}${today ? ", today" : ""}`,
+    todayLabel: "TODAY",
+    dialogDay: (number) => `Day ${number} · December 1–24`,
+    completeButton: "Mark as tried",
+    completedButton: "✓  I've tried this pause",
+    storageWarning: "Your browser doesn't allow local storage, so progress won't be saved after you leave."
+  }
+};
+
+if (englishDays.length !== days.length) {
+  throw new Error("The English calendar must contain one entry for every day.");
+}
+
 const grid = document.querySelector("#calendarGrid");
 const dialog = document.querySelector("#dayDialog");
 const progressTrack = document.querySelector(".progress-track");
@@ -202,6 +462,38 @@ const progressKey = "hjernero-calendar-completed-v1";
 let completedDays = new Set();
 let activeDay = null;
 let canSaveProgress = true;
+let currentLanguage = "da";
+
+function getCurrentDays() {
+  return currentLanguage === "en" ? englishDays : days;
+}
+
+function applyLanguage() {
+  const text = interfaceText[currentLanguage];
+  document.documentElement.lang = currentLanguage;
+  document.title = text.pageTitle;
+  document.querySelector('meta[name="description"]').content = text.metaDescription;
+
+  document.querySelectorAll("[data-i18n]").forEach((element) => {
+    const translation = text[element.dataset.i18n];
+    if (typeof translation !== "string") {
+      throw new Error(`Missing ${currentLanguage} translation: ${element.dataset.i18n}`);
+    }
+    element.textContent = translation;
+  });
+  document.querySelectorAll("[data-i18n-aria-label]").forEach((element) => {
+    const translation = text[element.dataset.i18nAriaLabel];
+    if (typeof translation !== "string") {
+      throw new Error(`Missing ${currentLanguage} aria translation: ${element.dataset.i18nAriaLabel}`);
+    }
+    element.setAttribute("aria-label", translation);
+  });
+  document.querySelectorAll("[data-language-toggle]").forEach((button) => {
+    button.textContent = text.languageButton;
+    button.setAttribute("aria-label", text.languageButtonAria);
+    button.lang = currentLanguage === "da" ? "en" : "da";
+  });
+}
 
 function loadProgress() {
   try {
@@ -225,13 +517,13 @@ function saveProgress() {
     canSaveProgress = false;
   }
   storageNotice.hidden = canSaveProgress;
-  storageNotice.textContent = canSaveProgress ? "" : "Din browser tillader ikke lokal lagring, så fremdriften gemmes ikke efter besøget.";
+  storageNotice.textContent = canSaveProgress ? "" : interfaceText[currentLanguage].storageWarning;
 }
 
 function renderProgress() {
   const count = completedDays.size;
   const percent = Math.round((count / days.length) * 100);
-  document.querySelector("#progressLabel").textContent = `${count} af 24 pauser prøvet`;
+  document.querySelector("#progressLabel").textContent = interfaceText[currentLanguage].progressLabel(count);
   document.querySelector("#progressPercent").textContent = `${percent}%`;
   document.querySelector("#progressFill").style.width = `${percent}%`;
   progressTrack.setAttribute("aria-valuenow", String(count));
@@ -240,8 +532,10 @@ function renderProgress() {
 function renderCalendar() {
   const today = new Date();
   const isDecember = today.getMonth() === 11;
+  const text = interfaceText[currentLanguage];
+  const currentDays = getCurrentDays();
 
-  days.forEach((day, index) => {
+  currentDays.forEach((day, index) => {
     const number = index + 1;
     const button = document.createElement("button");
     const numberLabel = document.createElement("span");
@@ -252,7 +546,7 @@ function renderCalendar() {
 
     button.type = "button";
     button.className = "door";
-    button.setAttribute("aria-label", `Låge ${number}: ${day.title}${completedDays.has(number) ? ", prøvet" : ""}${isToday ? ", i dag" : ""}`);
+    button.setAttribute("aria-label", text.doorLabel(number, day.title, completedDays.has(number), isToday));
     if (completedDays.has(number)) button.classList.add("is-complete");
     if (isToday) button.classList.add("is-today");
     numberLabel.className = "door-number";
@@ -264,7 +558,7 @@ function renderCalendar() {
     title.textContent = day.title;
     done.className = "door-check";
     done.setAttribute("aria-hidden", "true");
-    done.textContent = completedDays.has(number) ? "✓" : (isToday ? "I DAG" : "");
+    done.textContent = completedDays.has(number) ? "✓" : (isToday ? text.todayLabel : "");
     button.append(numberLabel, icon, title, done);
     button.addEventListener("click", () => openDay(number));
     grid.append(button);
@@ -272,10 +566,11 @@ function renderCalendar() {
 }
 
 function openDay(dayNumber) {
-  const day = days[dayNumber - 1];
+  const day = getCurrentDays()[dayNumber - 1];
+  const text = interfaceText[currentLanguage];
   activeDay = dayNumber;
   document.querySelector("#dialogIcon").textContent = day.icon;
-  document.querySelector("#dialogDay").textContent = `Låge ${String(dayNumber).padStart(2, "0")} · 1.–24. december`;
+  document.querySelector("#dialogDay").textContent = text.dialogDay(String(dayNumber).padStart(2, "0"));
   document.querySelector("#dialogCategory").textContent = day.category;
   document.querySelector("#dialogTitle").textContent = day.title;
   document.querySelector("#dialogTip").textContent = day.tip;
@@ -300,10 +595,10 @@ function openDay(dayNumber) {
   }
 
   const isComplete = completedDays.has(dayNumber);
-  completeButton.textContent = isComplete ? "✓  Den her pause har jeg prøvet" : "Markér som prøvet";
+  completeButton.textContent = isComplete ? text.completedButton : text.completeButton;
   completeButton.classList.toggle("is-complete", isComplete);
   storageNotice.hidden = canSaveProgress;
-  storageNotice.textContent = canSaveProgress ? "" : "Din browser tillader ikke lokal lagring, så fremdriften gemmes ikke efter besøget.";
+  storageNotice.textContent = canSaveProgress ? "" : text.storageWarning;
   if (!dialog.open) dialog.showModal();
 }
 
@@ -321,6 +616,17 @@ function toggleCompleted() {
 }
 
 completeButton.addEventListener("click", toggleCompleted);
+document.querySelectorAll("[data-language-toggle]").forEach((button) => {
+  button.addEventListener("click", () => {
+    currentLanguage = currentLanguage === "da" ? "en" : "da";
+    applyLanguage();
+    grid.replaceChildren();
+    renderCalendar();
+    renderProgress();
+    if (activeDay !== null && dialog.open) openDay(activeDay);
+  });
+});
 loadProgress();
+applyLanguage();
 renderCalendar();
 renderProgress();
