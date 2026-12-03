@@ -1,0 +1,10 @@
+{
+  "type": "module",
+  "scripts": {
+    "dev": "vite src --host localhost",
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "vite": "^8.4.1"
+  }
+}

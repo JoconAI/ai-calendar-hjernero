@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f8f6f0">
+    <meta name="description" content="24 små, venlige pauser til mere HjerneRO i december.">
+    <title>HjerneRO · 24 små pauser</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="wordmark" href="#" aria-label="HjerneRO julekalender, forsiden">
+        <span class="wordmark-icon" aria-hidden="true">✳</span>
+        <span>hjerne<span>RO</span></span>
+      </a>
+      <a class="about-link" href="#om-kalenderen">Om kalenderen <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+      <section class="intro" aria-labelledby="pageTitle">
+        <div class="intro-copy">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> En venlig decemberpause</p>
+          <h1 id="pageTitle">Lidt mere <span>ro</span><br>mellem tankerne.</h1>
+          <p class="intro-text">24 små låger med HjerneRO-inspirerede idéer. Vælg én, der passer til dig i dag — det tager kun et øjeblik.</p>
+          <div class="welcome-note">
+            <span class="note-icon" aria-hidden="true">☕</span>
+            <p>Ingen præstation, ingen perfekt jul. Bare et lille pusterum, når du har lyst.</p>
+          </div>
+        </div>
+        <div class="winter-art" aria-hidden="true">
+          <span class="art-sparkle sparkle-one">✦</span>
+          <span class="art-sparkle sparkle-two">✧</span>
+          <span class="art-moon">☾</span>
+          <div class="art-hill hill-back"></div>
+          <div class="art-hill hill-front"></div>
+          <div class="art-cabin"><span>▰</span></div>
+          <span class="art-tree tree-one">♠</span>
+          <span class="art-tree tree-two">♠</span>
+          <span class="art-caption">find dit lille åndehul</span>
+        </div>
+      </section>
+
+      <section class="calendar-section" aria-labelledby="calendarTitle">
+        <div class="section-top">
+          <div>
+            <p class="eyebrow">Din lille pausekalender</p>
+            <h2 id="calendarTitle">Åbn en låge <span aria-hidden="true">✳</span></h2>
+          </div>
+          <div class="progress-box" aria-live="polite">
+            <div class="progress-copy"><span id="progressLabel">0 af 24 pauser prøvet</span><span id="progressPercent">0%</span></div>
+            <div class="progress-track" role="progressbar" aria-label="Pauser prøvet" aria-valuemin="0" aria-valuemax="24" aria-valuenow="0">
+              <span id="progressFill"></span>
+            </div>
+          </div>
+        </div>
+        <p class="calendar-hint">Alle låger er åbne — vælg frit, spring rundt, og kom tilbage når som helst.</p>
+        <div id="calendarGrid" class="calendar-grid" aria-label="Julekalenderens 24 låger"></div>
+      </section>
+
+      <section id="om-kalenderen" class="closing-note">
+        <div class="closing-icon" aria-hidden="true">♡</div>
+        <div>
+          <h2>Små skridt tæller også</h2>
+          <p>Mindcamp beskriver HjerneRO som redskaber til færre bekymringer, mindre tankemylder og mere fokus på det, du kan påvirke. Kalenderens øvelser er selvstændige, generelle forslag — ikke gengivelse af kursusmateriale eller behandling. Hvis noget ikke føles rart, så stop eller vælg en anden pause.</p>
+        </div>
+        <a href="#calendarTitle" class="back-top">Til lågerne ↑</a>
+      </section>
+
+      <section class="sources" aria-labelledby="sourcesTitle">
+        <h2 id="sourcesTitle">Læs mere</h2>
+        <a href="https://mindcamp.io/" target="_blank" rel="noreferrer">Mindcamp · offentligt om HjerneRO <span aria-hidden="true">↗</span></a>
+        <a href="https://mindcamp.io/courses/hjernero-5-0/lektion/saadan-fungerer-forloebet-4/" target="_blank" rel="noreferrer">HjerneRO-forløbet · Mindcamp (login kan kræves) <span aria-hidden="true">↗</span></a>
+        <a href="https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/" target="_blank" rel="noreferrer">NHS · breathing exercises for stress <span aria-hidden="true">↗</span></a>
+        <a href="https://www.who.int/publications/i/item/9789240003927" target="_blank" rel="noreferrer">WHO · Doing What Matters in Times of Stress <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>En uofficiel, HjerneRO-inspireret kalender</span>
+      <span>Generel inspiration — ikke behandling eller rådgivning · Fremdrift gemmes lokalt</span>
+    </footer>
+
+    <dialog id="dayDialog" class="day-dialog" aria-labelledby="dialogTitle">
+      <form method="dialog"><button class="close-button" aria-label="Luk lågen">×</button></form>
+      <div id="dialogIcon" class="dialog-icon" aria-hidden="true"></div>
+      <p id="dialogDay" class="dialog-day"></p>
+      <p id="dialogCategory" class="dialog-category"></p>
+      <h2 id="dialogTitle"></h2>
+      <p id="dialogTip" class="dialog-tip"></p>
+      <div class="practice-box">
+        <span class="practice-label"><span aria-hidden="true">✦</span> Din lille øvelse</span>
+        <p id="dialogExercise"></p>
+      </div>
+      <a id="dialogMusic" class="music-link" target="_blank" rel="noreferrer" hidden>
+        <span aria-hidden="true">♫</span>
+        <span><small>Hvis du har lyst til et lydspor</small><strong id="musicTitle"></strong></span>
+        <span class="music-arrow" aria-hidden="true">↗</span>
+      </a>
+      <div id="dialogImage" class="picture-prompt" hidden>
+        <span aria-hidden="true">◉</span>
+        <p></p>
+      </div>
+      <button id="completeButton" class="complete-button" type="button"></button>
+      <p id="storageNotice" class="storage-notice" hidden></p>
+    </dialog>
+  </body>
+</html>
